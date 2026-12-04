@@ -1,0 +1,313 @@
+// ==========================================================================
+// Page Sections : Scroll-Snap Responsive, Intro, Studio, Contact & Réseaux
+// ==========================================================================
+
+// Scroll-snap plein écran uniquement sur grand écran confortable
+// Sur mobile et tablette : défilement naturel et fluide sans coupure
+html.home-snap {
+  scroll-behavior: smooth;
+
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+
+  @media (min-width: 960px) and (min-height: 740px) {
+    scroll-snap-type: y mandatory;
+  }
+}
+
+.snap-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: 7.75rem 3.25rem;
+
+  @media (min-width: 760px) {
+    padding-block: 6rem 3.5rem;
+  }
+
+  @media (min-width: 960px) and (min-height: 740px) {
+    min-height: 100svh;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    padding-block: 5.75rem 2.75rem;
+  }
+}
+
+.snap-content {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.5rem, 3.2vh, 2.5rem);
+}
+
+.snap-section-last {
+  justify-content: space-between;
+  padding-bottom: 0;
+}
+
+.snap-last-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-block: 0.75rem 3rem;
+}
+
+.section-divider {
+  border-top: 1px solid var(--border);
+}
+
+// Intro compacte
+.intro-inner {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.intro-title {
+  font-size: clamp(1.9rem, 4.2vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.intro-description {
+  font-size: clamp(0.95rem, 1.4vw, 1.06rem);
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.products-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+// Studio sobre
+.studio-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+
+  @media (min-width: 820px) {
+    grid-template-columns: 0.65fr 1.35fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+}
+
+.studio-meta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 0.45rem;
+}
+
+.studio-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  font-size: 1rem;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+
+  strong {
+    color: var(--ink);
+    font-weight: 500;
+  }
+}
+
+.studio-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem 2rem;
+  margin-top: 0.75rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--border);
+
+  @media (min-width: 580px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  dt {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+    margin-bottom: 0.25rem;
+  }
+
+  dd {
+    font-size: 0.925rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+}
+
+// Contact & Réseaux
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+
+  @media (min-width: 860px) {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 2.75rem;
+    align-items: start;
+  }
+}
+
+.contact-direct {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.contact-email-link {
+  font-size: 0.98rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 2px;
+
+  &:hover {
+    border-color: var(--ink);
+  }
+}
+
+.copy-btn {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: $radius-pill;
+  color: var(--ink-secondary);
+  transition: all 0.18s $ease-out;
+
+  &:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+}
+
+.social-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  max-width: 340px;
+
+  li {
+    border-bottom: 1px solid var(--border);
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    padding: 0.65rem 0.35rem;
+    font-size: 0.925rem;
+    font-weight: 500;
+    color: var(--ink-secondary);
+    transition: color 0.18s $ease-out, padding-left 0.18s $ease-out;
+
+    &:hover {
+      color: var(--ink);
+      padding-left: 0.6rem;
+
+      .social-arrow {
+        opacity: 1;
+        transform: translate(2px, -2px);
+      }
+    }
+  }
+
+  .social-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .social-arrow {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+    opacity: 0.5;
+    transition: opacity 0.18s $ease-out, transform 0.18s $ease-out;
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  @media (min-width: 580px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  label {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--ink-secondary);
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    background-color: color-mix(in srgb, var(--bg-elevated) 76%, transparent);
+    border: 1px solid var(--border);
+    border-radius: $radius-block;
+    font-size: 0.9375rem;
+    transition: border-color 0.18s $ease-out, background-color 0.18s $ease-out;
+
+    &:focus {
+      outline: none;
+      border-color: var(--ink);
+      background-color: var(--bg-elevated);
+    }
+  }
+
+  textarea {
+    min-height: 112px;
+    resize: vertical;
+  }
+}
+
+.form-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.form-feedback {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+  min-height: 1.2em;
+}

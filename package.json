@@ -1,0 +1,9 @@
+{
+  "name": "douglasse-studio-website",
+  "version": "1.0.0",
+  "description": "Site officiel de Douglasse Studio — Applications Web, iOS, Android, macOS et Extensions Chrome par Yannis Le Chevere.",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/style.css --no-source-map",
+    "sass:watch": "sass --watch scss/main.scss:css/style.css --no-source-map"
+  }
+}

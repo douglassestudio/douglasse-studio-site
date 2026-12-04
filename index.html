@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fr" class="home-snap">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Douglasse Studio — Applications &amp; Extensions</title>
+    <meta
+      name="description"
+      content="Douglasse Studio — Applications web, iOS, Android, macOS et extensions Chrome créées par Yannis Le Chevere."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Douglasse Studio — Applications &amp; Extensions" />
+    <meta
+      property="og:description"
+      content="Studio indépendant de Yannis Le Chevere. Applications iOS, Android, web, macOS et extensions Chrome."
+    />
+    <meta property="og:locale" content="fr_FR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <!-- Détection immédiate du thème navigateur pour éviter tout flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('douglasse-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Typographie : Inter & IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- En-tête flottant en 3 bulles -->
+    <header class="site-header" id="top">
+      <div class="container header-pills">
+        <a href="#produits" class="header-pill brand-pill" aria-label="Douglasse Studio — Accueil">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="currentColor" />
+            <path
+              d="M17 19H30.5C38.5081 19 45 24.8203 45 32C45 39.1797 38.5081 45 30.5 45H17V19Z"
+              stroke="var(--bg)"
+              stroke-width="3.5"
+            />
+            <circle cx="30.5" cy="32" r="4.25" fill="var(--bg)" />
+          </svg>
+          <span>Douglasse Studio</span>
+        </a>
+
+        <nav class="header-pill nav-pill" id="main-nav" aria-label="Navigation principale">
+          <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+          <a href="#produits" class="nav-link is-active" data-section="produits">Produits</a>
+          <a href="#studio" class="nav-link" data-section="studio">Le Studio</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <button
+          type="button"
+          class="header-pill theme-pill"
+          id="theme-toggle"
+          aria-label="Changer de thème"
+          title="Changer de thème"
+        >
+          <span class="theme-icon-wrap" aria-hidden="true">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M12 2.5V5M12 19V21.5M4.9 4.9L6.7 6.7M17.3 17.3L19.1 19.1M2.5 12H5M19 12H21.5M4.9 19.1L6.7 17.3M17.3 6.7L19.1 4.9"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Repère visuel discret sur le côté droit -->
+    <nav class="side-dots" id="side-dots" aria-label="Progression dans la page">
+      <a href="#produits" class="side-dot is-active" data-section="produits" aria-label="Produits">
+        <span class="side-dot-label">Produits</span>
+      </a>
+      <a href="#studio" class="side-dot" data-section="studio" aria-label="Le Studio">
+        <span class="side-dot-label">Le Studio</span>
+      </a>
+      <a href="#contact" class="side-dot" data-section="contact" aria-label="Contact">
+        <span class="side-dot-label">Contact</span>
+      </a>
+    </nav>
+
+    <main>
+      <!-- Écran 1 : Intro + Produits -->
+      <section class="snap-section snap-products" id="produits" aria-labelledby="products-heading">
+        <div class="container snap-content">
+          <div class="intro-inner">
+            <h1 class="intro-title">Douglasse Studio</h1>
+            <p class="intro-description">
+              Studio indépendant de Yannis Le Chevere. Applications iOS, Android, web, macOS et extensions Chrome.
+            </p>
+          </div>
+
+          <div class="products-block">
+            <div class="products-head">
+              <h2 class="section-heading" id="products-heading">Produits</h2>
+              <span class="results-meta" id="results-meta" aria-live="polite">4 produits</span>
+            </div>
+
+            <!-- Recherche, filtres et tri posés directement sur la page -->
+            <div class="products-controls" role="region" aria-label="Recherche, filtres et tri">
+              <div class="controls-row">
+                <div class="search-field">
+                  <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="7.25" cy="7.25" r="4.75" stroke="currentColor" stroke-width="1.4" />
+                    <path d="M11 11L14 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                  </svg>
+                  <label for="project-search" class="sr-only">Rechercher un produit</label>
+                  <input
+                    type="search"
+                    id="project-search"
+                    placeholder="Rechercher une app ou une extension..."
+                    autocomplete="off"
+                  />
+                  <button type="button" class="search-clear" id="search-clear" aria-label="Effacer la recherche">
+                    ✕
+                  </button>
+                </div>
+
+                <div class="sort-control">
+                  <label for="project-sort">Trier</label>
+                  <select id="project-sort" aria-label="Trier les produits">
+                    <option value="recent">Plus récents</option>
+                    <option value="az">Nom (A → Z)</option>
+                    <option value="za">Nom (Z → A)</option>
+                    <option value="category">Catégorie</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="filter-pills" id="filter-pills" role="group" aria-label="Filtrer par catégorie">
+                <button type="button" class="filter-btn is-active" data-filter="all">Tous</button>
+                <button type="button" class="filter-btn" data-filter="application">Applications</button>
+                <button type="button" class="filter-btn" data-filter="extension">Extensions Chrome</button>
+                <button type="button" class="filter-btn" data-filter="mobile">iOS &amp; Android</button>
+                <button type="button" class="filter-btn" data-filter="web">Web</button>
+              </div>
+            </div>
+
+            <!-- Grille App Store Connect -->
+            <div id="projects-container" class="apps-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Écran 2 : Le Studio -->
+      <section class="snap-section section-divider" id="studio" aria-labelledby="studio-heading">
+        <div class="container studio-layout">
+          <div class="studio-left">
+            <h2 class="section-heading" id="studio-heading">Le Studio</h2>
+            <p class="studio-meta">Yannis Le Chevere · Auto-entreprise</p>
+          </div>
+
+          <div class="studio-right">
+            <p>
+              <strong>Douglasse Studio</strong> est une structure indépendante créée pour concevoir, développer et publier des logiciels du quotidien sans intermédiaire.
+            </p>
+            <p>
+              Chaque produit répond à un usage précis : noter ses jeux vidéo sur <strong>Critik</strong>, enrichir son français avec <strong>Hapax</strong>, filtrer le contenu IA avec <strong>Block AI</strong> ou détacher une capture du navigateur avec <strong>Wisp</strong>.
+            </p>
+
+            <dl class="studio-facts">
+              <div>
+                <dt>Supports</dt>
+                <dd>iOS, Android, Web, macOS, Chrome</dd>
+              </div>
+              <div>
+                <dt>Fondateur</dt>
+                <dd>Yannis Le Chevere</dd>
+              </div>
+              <div>
+                <dt>Statut</dt>
+                <dd>Auto-entreprise (France)</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Écran 3 : Contact + Footer intégré -->
+      <div class="snap-section snap-section-last section-divider" id="contact">
+        <section class="snap-last-main" aria-labelledby="contact-heading">
+          <div class="container contact-grid">
+            <div>
+              <h2 class="section-heading" id="contact-heading">Contact</h2>
+              <p class="section-lead" style="margin-top: 0.75rem;">
+                Une question sur une application, un bug à signaler ou un projet à discuter ?
+              </p>
+
+              <div class="contact-direct">
+                <a href="mailto:contact@douglassestudio.com" id="studio-email" class="contact-email-link">
+                  contact@douglassestudio.com
+                </a>
+                <button type="button" class="copy-btn" id="copy-email-btn">Copier</button>
+              </div>
+
+              <ul class="social-list" aria-label="Réseaux sociaux de Douglasse Studio">
+                <li>
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="social-left">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <rect width="24" height="24" rx="5" fill="#0A66C2" />
+                        <path d="M7.2 9.8V17.5M7.2 6.8V7.1M11 17.5V13.2C11 11.7 11.9 10.7 13.3 10.7C14.7 10.7 15.5 11.6 15.5 13.2V17.5M11 9.8V17.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <span>LinkedIn</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="social-left">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <circle cx="12" cy="12" r="11" fill="#1877F2" />
+                        <path d="M13.4 22.9V13.9H16.2L16.7 10.5H13.4V8.4C13.4 7.4 13.7 6.8 15.1 6.8H16.8V3.8C16.5 3.7 15.4 3.6 14.2 3.6C11.6 3.6 9.8 5.2 9.8 8.1V10.5H7V13.9H9.8V22.8" fill="#FFFFFF" />
+                      </svg>
+                      <span>Facebook</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="social-left">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <rect width="24" height="24" rx="5" fill="#111110" />
+                        <path d="M16.9 5.5h2.4l-5.2 5.9 6.1 8.1h-4.8l-3.8-4.9-4.3 4.9H4.9l5.6-6.4L4.6 5.5h4.9l3.4 4.5 4-4.5Zm-.8 12.6h1.3L8.7 6.8H7.3l8.8 11.3Z" fill="#FFFFFF" />
+                      </svg>
+                      <span>X</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="social-left">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <defs>
+                          <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
+                            <stop offset="0%" stop-color="#fdf497" />
+                            <stop offset="5%" stop-color="#fdf497" />
+                            <stop offset="45%" stop-color="#fd5949" />
+                            <stop offset="60%" stop-color="#d6249f" />
+                            <stop offset="90%" stop-color="#285AEB" />
+                          </radialGradient>
+                        </defs>
+                        <rect x="1" y="1" width="22" height="22" rx="6" fill="url(#ig-grad)" />
+                        <circle cx="12" cy="12" r="4.4" stroke="#FFFFFF" stroke-width="1.9" />
+                        <circle cx="17.5" cy="6.5" r="1.25" fill="#FFFFFF" />
+                      </svg>
+                      <span>Instagram</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="social-left">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <rect width="24" height="24" rx="5" fill="#111110" />
+                        <path d="M15.4 5h-2.2v9.1a2.1 2.1 0 1 1-2.1-2.1c.2 0 .5.1.7.2V9.9a4.3 4.3 0 1 0 3.6 4.2V9.5a5.3 5.3 0 0 0 3.1 1V8.3A3.2 3.2 0 0 1 15.4 5Z" fill="#25F4EE" transform="translate(-0.6, -0.5)" />
+                        <path d="M15.4 5h-2.2v9.1a2.1 2.1 0 1 1-2.1-2.1c.2 0 .5.1.7.2V9.9a4.3 4.3 0 1 0 3.6 4.2V9.5a5.3 5.3 0 0 0 3.1 1V8.3A3.2 3.2 0 0 1 15.4 5Z" fill="#FE2C55" transform="translate(0.6, 0.5)" />
+                        <path d="M15.4 5h-2.2v9.1a2.1 2.1 0 1 1-2.1-2.1c.2 0 .5.1.7.2V9.9a4.3 4.3 0 1 0 3.6 4.2V9.5a5.3 5.3 0 0 0 3.1 1V8.3A3.2 3.2 0 0 1 15.4 5Z" fill="#FFFFFF" />
+                      </svg>
+                      <span>TikTok</span>
+                    </span>
+                    <span class="social-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Nom *</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Votre nom" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">E-mail *</label>
+                  <input type="email" id="contact-email" name="email" placeholder="vous@exemple.fr" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Sujet</label>
+                <select id="contact-subject" name="subject">
+                  <option value="Question sur un produit">Question sur un produit</option>
+                  <option value="Support ou bug">Support ou bug</option>
+                  <option value="Collaboration">Collaboration</option>
+                  <option value="Autre">Autre</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message *</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  placeholder="Votre message..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-footer">
+                <span class="form-feedback" id="form-feedback" role="status" aria-live="polite"></span>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Pied de page intégré au dernier écran -->
+        <footer class="site-footer">
+          <div class="container footer-simple">
+            <span>© <span id="current-year">2026</span> Douglasse Studio — Yannis Le Chevere</span>
+            <div class="footer-simple-links">
+              <a href="legal.html?doc=mentions">Mentions légales</a>
+              <a href="legal.html?doc=confidentialite">Confidentialité</a>
+              <a href="#produits">Haut ↑</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="js/projects-data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

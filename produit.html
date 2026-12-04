@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" class="home-snap">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produit — Douglasse Studio</title>
+    <meta name="description" content="Fiche produit détaillée — Douglasse Studio." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Produit — Douglasse Studio" />
+    <meta property="og:description" content="Découvrez les applications et extensions conçues par Douglasse Studio." />
+    <meta property="og:locale" content="fr_FR" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('douglasse-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- En-tête flottant en 3 bulles -->
+    <header class="site-header" id="top">
+      <div class="container header-pills header-pills-compact">
+        <a href="index.html#produits" class="header-pill back-pill" aria-label="Retour aux produits">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Produits</span>
+        </a>
+
+        <a href="index.html" class="header-pill brand-pill brand-pill-center" aria-label="Douglasse Studio — Accueil">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="currentColor" />
+            <path
+              d="M17 19H30.5C38.5081 19 45 24.8203 45 32C45 39.1797 38.5081 45 30.5 45H17V19Z"
+              stroke="var(--bg)"
+              stroke-width="3.5"
+            />
+            <circle cx="30.5" cy="32" r="4.25" fill="var(--bg)" />
+          </svg>
+          <span>Douglasse Studio</span>
+        </a>
+
+        <button
+          type="button"
+          class="header-pill theme-pill"
+          id="theme-toggle"
+          aria-label="Changer de thème"
+          title="Changer de thème"
+        >
+          <span class="theme-icon-wrap" aria-hidden="true">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M12 2.5V5M12 19V21.5M4.9 4.9L6.7 6.7M17.3 17.3L19.1 19.1M2.5 12H5M19 12H21.5M4.9 19.1L6.7 17.3M17.3 6.7L19.1 4.9"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Repère visuel discret sur le côté droit -->
+    <nav class="side-dots" id="side-dots" aria-label="Progression dans la fiche produit">
+      <a href="#produit-presentation" class="side-dot is-active" data-section="produit-presentation" aria-label="Présentation">
+        <span class="side-dot-label">Présentation</span>
+      </a>
+      <a href="#produit-apercus" class="side-dot" data-section="produit-apercus" aria-label="Aperçus">
+        <span class="side-dot-label">Aperçus</span>
+      </a>
+      <a href="#produit-details" class="side-dot" data-section="produit-details" aria-label="Autres produits">
+        <span class="side-dot-label">Plus</span>
+      </a>
+    </nav>
+
+    <main id="product-page-root"></main>
+
+    <script src="js/projects-data.js"></script>
+    <script src="js/product-page.js"></script>
+  </body>
+</html>
