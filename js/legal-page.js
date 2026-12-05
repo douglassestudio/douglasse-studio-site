@@ -503,6 +503,147 @@
           }
         }
       }
+    },
+
+    wisp: {
+      version: '1.0.0',
+      bilingual: true,
+      tabs: [
+        { key: 'mentions', labelFr: 'Mentions légales', labelEn: 'Legal Notice' },
+        { key: 'confidentialite', labelFr: 'Politique de confidentialité', labelEn: 'Privacy Policy' }
+      ],
+      docs: {
+        mentions: {
+          dateFr: '5 décembre 2026',
+          dateEn: 'December 5, 2026',
+          fr: {
+            title: 'Mentions Légales — Wisp',
+            sections: [
+              {
+                h: '1. Éditeur de l’extension',
+                p: 'L’extension Chrome Wisp est éditée par :',
+                bullets: [
+                  'Éditeur : Yannis Le Chevere EI',
+                  'Nom commercial : DOUGLASSE STUDIO',
+                  'Statut juridique : Entrepreneur Individuel (Auto-entreprise)',
+                  'SIREN : 132 848 318 | SIRET : 132 848 318 00011',
+                  'Contact : contact@douglassestudio.com'
+                ]
+              },
+              {
+                h: '2. Distribution',
+                p: 'L’extension Wisp est distribuée officiellement via le Chrome Web Store (Google LLC / Google Ireland Limited).'
+              },
+              {
+                h: '3. Propriété intellectuelle',
+                p: 'Le code source, l’interface et l’identité visuelle de Wisp sont la propriété exclusive de Douglasse Studio.'
+              }
+            ]
+          },
+          en: {
+            title: 'Legal Notice — Wisp',
+            sections: [
+              {
+                h: '1. Publisher',
+                p: 'The Wisp Chrome extension is published by:',
+                bullets: [
+                  'Publisher: Yannis Le Chevere EI',
+                  'Trade name: DOUGLASSE STUDIO',
+                  'Legal status: Sole Proprietorship (Auto-entreprise, France)',
+                  'SIREN: 132 848 318 | SIRET: 132 848 318 00011',
+                  'Contact: contact@douglassestudio.com'
+                ]
+              },
+              {
+                h: '2. Distribution',
+                p: 'Wisp is officially distributed through the Chrome Web Store (Google LLC / Google Ireland Limited).'
+              },
+              {
+                h: '3. Intellectual Property',
+                p: 'The source code, interface, and visual identity of Wisp are the exclusive property of Douglasse Studio.'
+              }
+            ]
+          }
+        },
+        confidentialite: {
+          dateFr: '5 décembre 2026',
+          dateEn: 'December 5, 2026',
+          fr: {
+            title: 'Politique de Confidentialité — Extension Wisp',
+            sections: [
+              {
+                h: '1. Engagement et responsable du traitement',
+                paragraphs: [
+                  'La présente Politique de Confidentialité détaille les garanties de confidentialité de l’extension Chrome Wisp, éditée par Yannis Le Chevere EI (Douglasse Studio, SIRET 132 848 318 00011).',
+                  'Wisp fonctionne 100 % hors ligne et ne communique jamais avec aucun serveur externe.'
+                ]
+              },
+              {
+                h: '2. Absence de collecte de données',
+                p: 'Wisp ne collecte, ne stocke sur aucun serveur externe, ne transmet, ne vend et ne partage aucune donnée personnelle, aucun historique de navigation et aucune information utilisateur :',
+                bullets: [
+                  'Aucune capture d’écran n’est envoyée sur Internet ni sur un cloud tiers.',
+                  'Aucune donnée d’identification, adresse IP ou comportement de navigation n’est enregistré.',
+                  'Aucun traceur, aucun outil d’analyse (analytics) et aucune publicité ne sont intégrés à l’extension.'
+                ]
+              },
+              {
+                h: '3. Stockage 100 % local (chrome.storage.local)',
+                p: 'Toutes les images capturées et vos réglages restent strictement sur votre appareil via l’API de stockage locale native de Chrome (chrome.storage.local). Vous pouvez effacer votre historique de captures à tout moment en un clic dans l’extension ou en la désinstallant.'
+              },
+              {
+                h: '4. Permissions du navigateur',
+                p: 'Les permissions demandées servent uniquement à capturer, à votre demande explicite, la zone sélectionnée sur l’onglet actif et à afficher la carte flottante sur vos autres onglets. Aucun contenu n’est lu en arrière-plan ni transmis à l’extérieur.'
+              },
+              {
+                h: '5. Conformité Chrome Web Store',
+                p: 'Wisp respecte intégralement les règles relatives aux données utilisateur du Chrome Web Store, y compris les exigences d’utilisation limitée (Limited Use).'
+              },
+              {
+                h: '6. Contact et droits (RGPD)',
+                p: 'Pour toute question relative à la confidentialité ou à vos droits au titre du RGPD, écrivez à contact@douglassestudio.com. Vous disposez également du droit d’introduire une réclamation auprès de la CNIL (www.cnil.fr).'
+              }
+            ]
+          },
+          en: {
+            title: 'Privacy Policy — Wisp Extension',
+            sections: [
+              {
+                h: '1. Commitment & Data Controller',
+                paragraphs: [
+                  'This Privacy Policy explains how the Wisp Chrome extension, published by Yannis Le Chevere EI (Douglasse Studio, SIRET 132 848 318 00011), protects your privacy.',
+                  'Wisp operates 100% offline and never communicates with any external server.'
+                ]
+              },
+              {
+                h: '2. Zero Data Collection',
+                p: 'Wisp does not collect, store on external servers, transmit, sell, or share any personal data, browsing history, or user information:',
+                bullets: [
+                  'Captured screenshots never leave your device and are never uploaded to any cloud or third-party server.',
+                  'No personal identifiers, IP addresses, or browsing activity are tracked or logged.',
+                  'Wisp contains no trackers, no analytics, and no advertisements.'
+                ]
+              },
+              {
+                h: '3. Strictly Local Storage (chrome.storage.local)',
+                p: 'All captured images and settings remain strictly on your local device via Chrome’s native local storage API (chrome.storage.local). You can delete your capture history at any time in one click inside the extension or by uninstalling Wisp.'
+              },
+              {
+                h: '4. Browser Permissions',
+                p: 'Requested permissions are used solely to capture the area you explicitly select on the active tab and display the floating reference card across your tabs. No page content is ever read in the background or sent externally.'
+              },
+              {
+                h: '5. Chrome Web Store Compliance',
+                p: 'Wisp fully complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.'
+              },
+              {
+                h: '6. Contact & GDPR Rights',
+                p: 'For any privacy questions or GDPR inquiries, please contact contact@douglassestudio.com. You also have the right to lodge a complaint with your local data protection authority (CNIL in France: www.cnil.fr).'
+              }
+            ]
+          }
+        }
+      }
     }
   };
 
