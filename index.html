@@ -6,25 +6,38 @@
     <title>Douglasse Studio - Application creation</title>
     <meta
       name="description"
-      content="Douglasse Studio — Applications web, iOS, Android, macOS et extensions Chrome créées par Yannis Le Chevere."
+      content="Douglasse Studio, studio indépendant de Yannis Le Chevere : création d’applications iOS, Android, web, macOS et d’extensions Chrome (Critik, Hapax, Block AI, Wisp)."
     />
+    <meta
+      name="keywords"
+      content="Douglasse Studio, Yannis Le Chevere, création d'applications, application creation, studio logiciel indépendant, Critik, noter jeux vidéo, Hapax, vocabulaire français, Block AI, bloquer IA Chrome, Wisp, extension Chrome, application iOS, application Android, application macOS"
+    />
+    <meta name="author" content="Yannis Le Chevere — Douglasse Studio" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://douglassestudio.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Douglasse Studio" />
     <meta property="og:title" content="Douglasse Studio - Application creation" />
     <meta
       property="og:description"
-      content="Studio indépendant de Yannis Le Chevere. Applications iOS, Android, web, macOS et extensions Chrome."
+      content="Studio indépendant de Yannis Le Chevere. Applications iOS, Android, web, macOS et extensions Chrome : Critik, Hapax, Block AI et Wisp."
     />
     <meta property="og:image" content="https://douglassestudio.com/assets/banniere_linkedin_douglasse.png" />
     <meta property="og:url" content="https://douglassestudio.com/" />
     <meta property="og:locale" content="fr_FR" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Douglasse Studio - Application creation" />
+    <meta
+      name="twitter:description"
+      content="Applications iOS, Android, web, macOS et extensions Chrome par Yannis Le Chevere."
+    />
+    <meta name="twitter:image" content="https://douglassestudio.com/assets/banniere_linkedin_douglasse.png" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96x96.png" />
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
 
-    <!-- Données structurées Google (Nom du site + Logo officiel) -->
+    <!-- Données structurées Google (Site, Organisation & Applications) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -32,20 +45,63 @@
           {
             "@type": "WebSite",
             "name": "Douglasse Studio",
-            "url": "https://douglassestudio.com/"
+            "alternateName": "Douglasse Studio - Application creation",
+            "url": "https://douglassestudio.com/",
+            "inLanguage": "fr-FR"
           },
           {
             "@type": "Organization",
             "name": "Douglasse Studio",
             "url": "https://douglassestudio.com/",
             "logo": "https://douglassestudio.com/assets/logo_douglasse_300x300.png",
+            "email": "contact@douglassestudio.com",
             "founder": {
               "@type": "Person",
               "name": "Yannis Le Chevere"
             },
             "sameAs": [
-              "https://www.linkedin.com/company/douglassestudio"
+              "https://www.linkedin.com/company/douglassestudio",
+              "https://github.com/douglassestudio"
             ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Critik",
+            "applicationCategory": "EntertainmentApplication",
+            "operatingSystem": "iOS, Android, Web",
+            "description": "Application pour noter vos jeux vidéo, rédiger des critiques et suivre votre ludothèque.",
+            "url": "https://douglassestudio.com/produit.html?id=critik",
+            "author": { "@type": "Organization", "name": "Douglasse Studio" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Hapax",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "iOS, Android",
+            "description": "Application pour enrichir votre vocabulaire français avec des parcours et exercices quotidiens.",
+            "url": "https://douglassestudio.com/produit.html?id=hapax",
+            "downloadUrl": "https://apps.apple.com/app/hapax/id6835464688",
+            "author": { "@type": "Organization", "name": "Douglasse Studio" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Block AI",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Chrome, Chromium",
+            "description": "Extension Chrome qui supprime les aperçus IA, le mode IA et bloque l’IA intrusive sur le web et Google Workspace.",
+            "url": "https://douglassestudio.com/produit.html?id=block-ai",
+            "downloadUrl": "https://chromewebstore.google.com/detail/block-ai/egfhafggkoknnhabijinmnkifpmaihmc?hl=fr",
+            "author": { "@type": "Organization", "name": "Douglasse Studio" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Wisp",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Chrome, Chromium",
+            "description": "Extension Chrome pour capturer une zone d’une page web en carte flottante persistante entre onglets.",
+            "url": "https://douglassestudio.com/produit.html?id=wisp",
+            "downloadUrl": "https://chromewebstore.google.com/detail/wisp/kiecfkgemomkgnffnkodgdahnfejahem?hl=fr",
+            "author": { "@type": "Organization", "name": "Douglasse Studio" }
           }
         ]
       }
@@ -199,6 +255,14 @@
 
             <!-- Grille App Store Connect -->
             <div id="projects-container" class="apps-grid"></div>
+            <noscript>
+              <ul>
+                <li><a href="produit.html?id=critik">Critik — Noter vos jeux vidéo et suivre votre ludothèque</a></li>
+                <li><a href="produit.html?id=hapax">Hapax — Enrichir votre vocabulaire français</a></li>
+                <li><a href="produit.html?id=block-ai">Block AI — Extension Chrome pour bloquer l’IA intrusive</a></li>
+                <li><a href="produit.html?id=wisp">Wisp — Extension Chrome de capture flottante entre onglets</a></li>
+              </ul>
+            </noscript>
           </div>
         </div>
       </section>

@@ -211,6 +211,22 @@
 
     document.title = `${project.name} — Douglasse Studio`;
 
+    // Mise à jour dynamique des métadonnées SEO pour chaque produit
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', `${project.name} par Douglasse Studio : ${project.shortDesc}`);
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', `${project.name} — Douglasse Studio`);
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute('content', project.shortDesc);
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = `https://douglassestudio.com/produit.html?id=${encodeURIComponent(project.id)}`;
+
     const downloadsHtml = (project.downloads || [])
       .map((dl) => {
         if (!dl.url) {
