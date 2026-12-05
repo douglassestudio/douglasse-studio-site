@@ -420,6 +420,89 @@
           }
         }
       }
+    },
+
+    'block-ai': {
+      version: '1.4.1',
+      bilingual: false,
+      tabs: [
+        { key: 'mentions', labelFr: 'Mentions légales', labelEn: 'Mentions légales' },
+        { key: 'confidentialite', labelFr: 'Politique de confidentialité', labelEn: 'Politique de confidentialité' }
+      ],
+      docs: {
+        mentions: {
+          dateFr: '5 décembre 2026',
+          dateEn: '5 décembre 2026',
+          fr: {
+            title: 'Mentions Légales — Block AI',
+            sections: [
+              {
+                h: '1. Éditeur de l’extension',
+                p: 'L’extension Chrome Block AI est éditée par :',
+                bullets: [
+                  'Éditeur : Yannis Le Chevere EI',
+                  'Nom commercial : DOUGLASSE STUDIO',
+                  'Statut juridique : Entrepreneur Individuel (Auto-entreprise)',
+                  'SIREN : 132 848 318 | SIRET : 132 848 318 00011',
+                  'Contact : contact@douglassestudio.com'
+                ]
+              },
+              {
+                h: '2. Distribution',
+                p: 'L’extension Block AI est distribuée officiellement via le Chrome Web Store (Google LLC / Google Ireland Limited).'
+              },
+              {
+                h: '3. Propriété intellectuelle',
+                p: 'Le code source, l’interface et l’identité visuelle de l’extension Block AI sont la propriété exclusive de Douglasse Studio. Les noms de services tiers cités (Google, Bing, ChatGPT, Claude, Perplexity, etc.) appartiennent à leurs propriétaires respectifs.'
+              }
+            ]
+          }
+        },
+        confidentialite: {
+          dateFr: '5 décembre 2026',
+          dateEn: '5 décembre 2026',
+          fr: {
+            title: 'Politique de Confidentialité — Extension Block AI',
+            sections: [
+              {
+                h: '1. Engagement et responsable du traitement',
+                paragraphs: [
+                  'La présente Politique de Confidentialité explique la manière dont l’extension navigateur Block AI (éditée par Yannis Le Chevere EI — Douglasse Studio, SIRET 132 848 318 00011) protège votre vie privée.',
+                  'Block AI a été conçue dès l’origine selon le principe du respect absolu de la vie privée (« Privacy by Design ») : aucune donnée personnelle n’est collectée, enregistrée ou transmise.'
+                ]
+              },
+              {
+                h: '2. Absence de collecte de données',
+                p: 'Block AI ne collecte aucune donnée personnelle ni aucune donnée de navigation :',
+                bullets: [
+                  'Aucun historique de navigation, aucune URL visitée et aucune requête de recherche n’est collectée ou envoyée à un serveur externe.',
+                  'Aucune donnée d’identification (nom, adresse e-mail, adresse IP ou identifiant publicitaire) n’est recueillie.',
+                  'L’extension ne contient aucun traceur, aucun outil d’analyse (analytics) et aucune publicité.'
+                ]
+              },
+              {
+                h: '3. Traitement 100 % local et préférences',
+                paragraphs: [
+                  'L’ensemble des traitements effectués par Block AI — masquage CSS des aperçus IA (Google AI Overview, Bing Copilot), masquage des boutons et panneaux IA dans Google Workspace, filtrage ou redirection d’URL de sites d’IA — s’exécute exclusivement en local sur votre appareil.',
+                  'Vos réglages personnels (activation des interrupteurs et liste personnalisée de sites à masquer) sont uniquement conservés localement dans le stockage de votre navigateur (API chrome.storage) afin de persister entre vos sessions. La désinstallation de l’extension supprime immédiatement ces préférences.'
+                ]
+              },
+              {
+                h: '4. Permissions du navigateur',
+                p: 'Les permissions demandées lors de l’installation servent uniquement à injecter localement les règles de masquage et de filtrage sur les pages web que vous consultez. Elles ne sont jamais utilisées pour lire, enregistrer ou transmettre vos contenus privés.'
+              },
+              {
+                h: '5. Partage avec des tiers & conformité Chrome Web Store',
+                p: 'Aucune donnée n’est vendue, louée, transférée ou partagée avec des tiers. L’utilisation des informations par l’extension respecte strictement les règles de données utilisateur du Chrome Web Store, y compris les exigences d’utilisation limitée (Limited Use).'
+              },
+              {
+                h: '6. Contact et vos droits (RGPD)',
+                p: 'Conformément au RGPD, vous pouvez nous contacter pour toute question relative à la confidentialité à l’adresse contact@douglassestudio.com. Vous disposez également du droit d’introduire une réclamation auprès de la CNIL (www.cnil.fr).'
+              }
+            ]
+          }
+        }
+      }
     }
   };
 
