@@ -190,9 +190,9 @@ window.DOUGLASSE_PROJECTS = [
   {
     id: 'wisp',
     name: 'Wisp',
-    shortDesc: 'Capturez une zone du navigateur et épinglez-la dans une autre fenêtre.',
+    shortDesc: 'Capturez n’importe quelle zone d’une page web en une carte flottante qui vous suit d’onglet en onglet.',
     description:
-      'Wisp capture instantanément une zone ou un onglet de votre navigateur pour l’ouvrir dans une fenêtre indépendante. Pratique pour comparer deux pages, garder un schéma, une maquette ou une documentation sous les yeux.',
+      'Wisp est un pense-bête visuel ultra-léger (25 Ko) qui découpe n’importe quelle zone d’une page web en une carte de référence flottante qui vous suit à travers vos onglets et fenêtres. Fini les allers-retours incessants entre onglets ou les fenêtres partagées : comparez des produits, croisez du code avec une documentation ou gardez des repères visuels devant vous.',
     category: 'extension',
     categoryLabel: 'Extension Chrome',
     deviceType: 'browser',
@@ -200,17 +200,18 @@ window.DOUGLASSE_PROJECTS = [
     platformKeys: ['chrome'],
     status: 'Disponible',
     year: 2026,
-    version: '1.0',
+    version: '1.0.0',
     dateOrder: 1,
     iconImage: 'assets/icon_produit/icon_wisp.png',
     videoUrl: '',
-    tags: ['Capture', 'Fenêtre', 'Productivité', 'Chrome'],
-    featuresTitle: 'Gardez vos repères sous les yeux',
+    tags: ['Capture', 'Carte flottante', 'Productivité', 'Chrome'],
+    featuresTitle: 'Capturer, épingler, masquer en un geste',
     features: [
-      'Capture rapide d’une zone ou de la page entière',
-      'Ouverture immédiate dans une fenêtre dédiée et redimensionnable',
-      'Idéal pour comparer deux documents ou travailler en multi-écrans',
-      'Léger et utilisable dès l’installation'
+      'Capture instantanée de n’importe quelle zone d’une page web (ou raccourci clavier)',
+      'Carte de référence flottante qui vous suit à travers tous vos onglets et fenêtres',
+      'Historique des captures avec affichage ou masquage en un clic',
+      'Idéal pour comparer des tableaux, vérifier un design ou croiser code et documentation',
+      'Ultra-léger (25 Ko) et respectueux de la vie privée : aucune donnée collectée'
     ],
     downloads: [
       {
