@@ -141,27 +141,28 @@ window.DOUGLASSE_PROJECTS = [
   {
     id: 'block-ai',
     name: 'Block AI',
-    shortDesc: 'Masquez les contenus et résumés générés par IA dans Chrome.',
+    shortDesc: 'Supprime les aperçus IA, le mode IA, filtre les sites d’IA et bloque l’IA intrusive sur le web et Google Workspace.',
     description:
-      'Block AI est une extension Chrome légère qui masque automatiquement les encarts, résumés et blocs générés par IA dans vos recherches et votre navigation quotidienne. Tout fonctionne localement sur votre ordinateur.',
+      'Block AI vous redonne le contrôle de votre navigation en masquant les éléments d’intelligence artificielle intrusive dans les moteurs de recherche, sur le web et dans Google Workspace. Chaque filtre se règle indépendamment en un clic, avec un fonctionnement 100 % local et sans aucune collecte de données.',
     category: 'extension',
     categoryLabel: 'Extension Chrome',
     deviceType: 'browser',
     platforms: ['Chrome', 'Chromium'],
     platformKeys: ['chrome'],
     status: 'Disponible',
-    year: 2025,
-    version: '1.0',
+    year: 2026,
+    version: '1.4.1',
     dateOrder: 2,
     iconImage: 'assets/icon_produit/icon_block_ai.png',
     videoUrl: '',
-    tags: ['Chrome', 'Filtre', 'Navigation', 'Vie privée'],
-    featuresTitle: 'Navigation directe et privée',
+    tags: ['Chrome', 'Google Workspace', 'AI Overview', 'Vie privée'],
+    featuresTitle: 'Reprenez le contrôle de votre navigation',
     features: [
-      'Masquage instantané des blocs et résumés IA dans les résultats web',
-      'Activation ou pause en un clic depuis la barre Chrome',
-      'Aucune collecte de données : exécution 100 % locale',
-      'Compatible Chrome, Brave, Arc et Edge'
+      'Supprime les aperçus IA (Google AI Overview, Bing Copilot) et le mode IA',
+      'Masque ou bloque les sites d’IA (ChatGPT, Claude, Perplexity…) et vos sites personnalisés',
+      'Cache les boutons « Aide-moi à écrire » et le panneau Gemini dans Google Docs, Sheets et Gmail',
+      'Masque les boutons IA sur le web avec réglage fin interrupteur par interrupteur',
+      'Respect absolu de la vie privée : exécution 100 % locale sans collecte de données personnelles'
     ],
     downloads: [
       {
