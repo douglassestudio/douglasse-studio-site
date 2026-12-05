@@ -1412,6 +1412,36 @@ button {
   color: var(--ink-secondary);
 }
 
+.legal-article .legal-doc-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.legal-article .lang-switch {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background-color: var(--bg-subtle);
+}
+
+.legal-article .lang-switch button {
+  height: 28px;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+  transition: background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1), color 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.legal-article .lang-switch button.is-active {
+  background-color: var(--ink);
+  color: var(--bg);
+}
+
 .legal-article h2 {
   font-size: 1.12rem;
   font-weight: 600;
@@ -1423,6 +1453,17 @@ button {
   font-size: 0.96rem;
   color: var(--ink-secondary);
   line-height: 1.72;
+}
+
+.legal-article ul {
+  margin-top: 0.5rem;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
 }
 
 @media print {

@@ -335,6 +335,8 @@
               <span class="showcase-block-title" style="margin-bottom: 0;">Documents légaux — ${escapeHtml(project.name)}</span>
               <div class="product-legal-links">
                 <a href="legal.html?doc=mentions&product=${encodeURIComponent(project.id)}">Mentions légales ↗</a>
+                ${project.id === 'critik' ? `<a href="legal.html?doc=cgu&product=${encodeURIComponent(project.id)}">CGU ↗</a>` : ''}
+                ${project.id === 'hapax' ? `<a href="legal.html?doc=cgu&product=${encodeURIComponent(project.id)}">CGU / CGV ↗</a>` : ''}
                 <a href="legal.html?doc=confidentialite&product=${encodeURIComponent(project.id)}">Politique de confidentialité ↗</a>
               </div>
             </section>

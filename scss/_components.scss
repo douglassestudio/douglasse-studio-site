@@ -937,6 +937,36 @@
     color: var(--ink-secondary);
   }
 
+  .legal-doc-actions {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .lang-switch {
+    display: inline-flex;
+    padding: 3px;
+    border: 1px solid var(--border);
+    border-radius: $radius-pill;
+    background-color: var(--bg-subtle);
+
+    button {
+      height: 28px;
+      padding: 0 0.7rem;
+      border-radius: $radius-pill;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-secondary);
+      transition: background-color 0.18s $ease-out, color 0.18s $ease-out;
+
+      &.is-active {
+        background-color: var(--ink);
+        color: var(--bg);
+      }
+    }
+  }
+
   h2 {
     font-size: 1.12rem;
     font-weight: 600;
@@ -948,6 +978,17 @@
     font-size: 0.96rem;
     color: var(--ink-secondary);
     line-height: 1.72;
+  }
+
+  ul {
+    margin-top: 0.5rem;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    color: var(--ink-secondary);
+    font-size: 0.95rem;
+    line-height: 1.65;
   }
 }
 
