@@ -254,7 +254,7 @@
                 <p class="product-subtitle">${escapeHtml(project.shortDesc)}</p>
                 <div class="app-meta" style="margin-top: 0.5rem;">
                   <span class="status-dot" aria-hidden="true"></span>
-                  <span>${escapeHtml(project.categoryLabel)} · v${escapeHtml(project.version)} · ${escapeHtml(project.platforms.join(' · '))}</span>
+                  <span>${escapeHtml(project.categoryLabel)} · ${escapeHtml(project.platforms.join(' · '))}</span>
                 </div>
               </div>
             </div>

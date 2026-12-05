@@ -15,10 +15,10 @@ Fichier : **`js/projects-data.js`**
 | **Critik** | App Store (iOS) | `js/projects-data.js` | **37** | `{ store: 'ios', ..., url: 'https://...' }` |
 | **Critik** | Google Play (Android) | `js/projects-data.js` | **38** | `{ store: 'android', ..., url: 'https://...' }` |
 | **Critik** | Version Web | `js/projects-data.js` | **39** | `{ store: 'web', ..., url: 'https://...' }` |
-| **Hapax** | App Store (iOS) | `js/projects-data.js` | **100** | `{ store: 'ios', ..., url: 'https://...' }` |
+| **Hapax** | App Store (iOS) | `js/projects-data.js` | **100** | *Déjà configuré ✓* |
 | **Hapax** | Google Play (Android) | `js/projects-data.js` | **101** | `{ store: 'android', ..., url: 'https://...' }` |
-| **Block AI** | Chrome Web Store | `js/projects-data.js` | **162** | `{ store: 'chrome', ..., url: 'https://...' }` |
-| **Wisp** | Chrome Web Store | `js/projects-data.js` | **205** | `{ store: 'chrome', ..., url: 'https://...' }` |
+| **Block AI** | Chrome Web Store | `js/projects-data.js` | **162** | *Déjà configuré ✓* |
+| **Wisp** | Chrome Web Store | `js/projects-data.js` | **210** | *Déjà configuré ✓* |
 
 ---
 

@@ -97,7 +97,12 @@ window.DOUGLASSE_PROJECTS = [
       'Lecture calme sans publicité ni notifications intrusives'
     ],
     downloads: [
-      { store: 'ios', label: 'App Store', sublabel: 'Télécharger sur', url: '' },
+      {
+        store: 'ios',
+        label: 'App Store',
+        sublabel: 'Télécharger sur',
+        url: 'https://apps.apple.com/app/hapax/id6835464688'
+      },
       { store: 'android', label: 'Google Play', sublabel: 'Disponible sur', url: '' }
     ],
     screenshots: [
@@ -159,7 +164,12 @@ window.DOUGLASSE_PROJECTS = [
       'Compatible Chrome, Brave, Arc et Edge'
     ],
     downloads: [
-      { store: 'chrome', label: 'Chrome Web Store', sublabel: 'Ajouter à Chrome', url: '' }
+      {
+        store: 'chrome',
+        label: 'Chrome Web Store',
+        sublabel: 'Ajouter à Chrome',
+        url: 'https://chromewebstore.google.com/detail/block-ai/egfhafggkoknnhabijinmnkifpmaihmc?hl=fr'
+      }
     ],
     screenshots: [
       {
@@ -202,7 +212,12 @@ window.DOUGLASSE_PROJECTS = [
       'Léger et utilisable dès l’installation'
     ],
     downloads: [
-      { store: 'chrome', label: 'Chrome Web Store', sublabel: 'Ajouter à Chrome', url: '' }
+      {
+        store: 'chrome',
+        label: 'Chrome Web Store',
+        sublabel: 'Ajouter à Chrome',
+        url: 'https://chromewebstore.google.com/detail/wisp/kiecfkgemomkgnffnkodgdahnfejahem?hl=fr'
+      }
     ],
     screenshots: [
       {
