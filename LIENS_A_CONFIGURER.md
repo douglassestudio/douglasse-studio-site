@@ -28,7 +28,7 @@ Fichier : **`index.html`**
 
 | Réseau | Fichier | Ligne | Attribut à modifier |
 | :--- | :--- | :---: | :--- |
-| **LinkedIn** | `index.html` | **226** | `href="https://www.linkedin.com/..."` |
+| **LinkedIn** | `index.html` | **226** | *Déjà configuré ✓* |
 | **Facebook** | `index.html` | **238** | `href="https://www.facebook.com/..."` |
 | **X (Twitter)** | `index.html` | **250** | `href="https://x.com/..."` |
 | **Instagram** | `index.html` | **262** | `href="https://www.instagram.com/..."` |
