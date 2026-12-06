@@ -34,7 +34,12 @@ window.DOUGLASSE_PROJECTS = [
       'Synchronisation entre iOS, Android et Web'
     ],
     downloads: [
-      { store: 'ios', label: 'App Store', sublabel: 'Télécharger sur', url: '' },
+      {
+        store: 'ios',
+        label: 'App Store',
+        sublabel: 'Télécharger sur',
+        url: 'https://apps.apple.com/app/critik/id6841630943'
+      },
       { store: 'android', label: 'Google Play', sublabel: 'Disponible sur', url: '' },
       { store: 'web', label: 'Version Web', sublabel: 'Ouvrir dans le navigateur', url: '' }
     ],

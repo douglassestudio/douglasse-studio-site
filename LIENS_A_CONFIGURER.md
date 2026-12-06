@@ -12,7 +12,7 @@ Fichier : **`js/projects-data.js`**
 
 | Produit | Plateforme | Fichier | Ligne | Champ à modifier |
 | :--- | :--- | :--- | :---: | :--- |
-| **Critik** | App Store (iOS) | `js/projects-data.js` | **37** | `{ store: 'ios', ..., url: 'https://...' }` |
+| **Critik** | App Store (iOS) | `js/projects-data.js` | **37** | *Déjà configuré ✓* |
 | **Critik** | Google Play (Android) | `js/projects-data.js` | **38** | `{ store: 'android', ..., url: 'https://...' }` |
 | **Critik** | Version Web | `js/projects-data.js` | **39** | `{ store: 'web', ..., url: 'https://...' }` |
 | **Hapax** | App Store (iOS) | `js/projects-data.js` | **100** | *Déjà configuré ✓* |
