@@ -362,12 +362,13 @@
     }
 
     if (dom.contactForm) {
-      dom.contactForm.addEventListener('submit', (e) => {
+      dom.contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const name = dom.contactForm.name.value.trim();
         const email = dom.contactForm.email.value.trim();
         const subject = dom.contactForm.subject.value;
         const message = dom.contactForm.message.value.trim();
+        const submitBtn = dom.contactForm.querySelector('button[type="submit"]');
 
         if (!name || !email || !message) {
           dom.formFeedback.textContent = 'Merci de renseigner votre nom, e-mail et message.';
@@ -379,14 +380,56 @@
           return;
         }
 
-        const mailtoSubject = encodeURIComponent(`[Douglasse Studio] ${subject} — ${name}`);
-        const mailtoBody = encodeURIComponent(
-          `Nom : ${name}\nE-mail : ${email}\nSujet : ${subject}\n\n${message}`
-        );
+        // Préfixe fixe dans l'objet pour filtrage automatique dans Outlook / Infomaniak
+        const subjectTagMap = {
+          'Question sur un produit': '[PRODUIT]',
+          'Support ou bug': '[SUPPORT]',
+          Collaboration: '[COLLABORATION]',
+          Autre: '[CONTACT]'
+        };
+        const tag = subjectTagMap[subject] || '[CONTACT]';
+        const formattedSubject = `${tag} ${subject} — ${name}`;
 
-        dom.formFeedback.textContent = 'Ouverture de votre client e-mail...';
-        window.location.href = `mailto:contact@douglassestudio.com?subject=${mailtoSubject}&body=${mailtoBody}`;
-        dom.contactForm.reset();
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Envoi...';
+        }
+        dom.formFeedback.textContent = 'Envoi en cours...';
+
+        try {
+          const response = await fetch('https://formsubmit.co/ajax/contact@douglassestudio.com', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json'
+            },
+            body: JSON.stringify({
+              _subject: formattedSubject,
+              _replyto: email,
+              _template: 'table',
+              _captcha: 'false',
+              Catégorie: subject,
+              Nom: name,
+              Email: email,
+              Message: message
+            })
+          });
+
+          if (!response.ok) {
+            throw new Error('HTTP ' + response.status);
+          }
+
+          dom.formFeedback.textContent = 'Message envoyé ✓ Merci, nous vous répondrons rapidement.';
+          dom.contactForm.reset();
+        } catch (_) {
+          dom.formFeedback.textContent =
+            'Envoi impossible pour le moment. Vous pouvez écrire directement à contact@douglassestudio.com.';
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Envoyer';
+          }
+        }
       });
     }
   }
