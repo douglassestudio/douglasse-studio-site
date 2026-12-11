@@ -789,6 +789,15 @@
 
     document.title = `${title}${product ? ' — ' + product.name : ''} — Douglasse Studio`;
 
+    // Balise canonical propre pour éviter tout avertissement de doublon dans Google Search Console
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = `https://douglassestudio.com/legal.html?doc=${encodeURIComponent(docKey)}${productParam}`;
+
     const downloadLabel = isEn ? 'Download PDF' : 'Télécharger en PDF';
     const datePrefix = isEn ? 'Updated on' : 'Mis à jour le';
 
